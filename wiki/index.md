@@ -24,7 +24,14 @@
 - [S06｜Factors influencing older adults’ acceptance of voice assistants](sources/source-06.md)
 
 ## Synthesis
-- [初步跨來源綜合](synthesis/initial-synthesis.md)：目前資料支持的初步發現、限制與研究缺口。
+- [跨來源綜合](synthesis/initial-synthesis.md)：目前資料支持的發現、設計推論、限制與研究缺口。
+
+## Outputs & QA
+- [六項來源人工 Ingest 與 Query 驗證](../outputs/INGEST_AND_QUERY_REPORT.md)：逐篇整理六項來源、整合方向與示範查詢。
+- [Lint 與交付檢查報告](../outputs/LINT_REPORT.md)：結構檢查、人工證據審查及未完成項目。
+- [教學 HTML 簡報](../outputs/teaching-slides.html)：8 張投影片，支援鍵盤／觸控導覽及列印。
+- [LLM Wiki Loop／Graph 設計與專題反思](../outputs/WORKFLOW_AND_REFLECTION.md)
+- [交付狀態](../outputs/DELIVERY_STATUS.md)
 
 ## Operations
 - [操作紀錄](../logs/log.md)
