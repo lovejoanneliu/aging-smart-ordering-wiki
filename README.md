@@ -26,3 +26,7 @@
 
 ## 教學簡報
 開啟 [outputs/teaching-slides.html](outputs/teaching-slides.html)。支援方向鍵、空白鍵、觸控滑動及列印／另存 PDF。
+## 作業說明與驗收
+- [LLM Wiki Loop／Graph 設計與專題反思](outputs/WORKFLOW_AND_REFLECTION.md)
+- [Codex 至少五篇來源 Ingest 操作手冊](outputs/CODEX_INGEST_RUNBOOK.md)
+- [交付狀態與已完成檢查](outputs/DELIVERY_STATUS.md)
