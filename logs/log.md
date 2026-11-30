@@ -16,3 +16,9 @@
 - 確認來源標記涵蓋 [S01]–[S06]，並存在 6 份對應來源頁。
 - 檢查 outputs/teaching-slides.html：含 8 張投影片、鍵盤導覽、觸控事件、列印樣式與完整 HTML 結尾。
 - 限制：此為透過 GitHub 已發布檔案進行的結構檢查，不等同在 Codex 執行 LLM Wiki ingest，也不等同瀏覽器實際互動測試或課堂使用者測試；尚未執行 Codex 專屬語意 lint。
+
+## [2026-11-30] assignment-packaging | Workflow and reflection
+- 新增 outputs/WORKFLOW_AND_REFLECTION.md：說明 Read → Summarize → Compare → Discuss → Ingest → Index/Log → Lint → Query → Generate 的 Loop 與 Graph，整理目前已完成檢查、研究限制、流程調整與反思。
+- 新增 outputs/CODEX_INGEST_RUNBOOK.md：提供在 OpenAI Codex 逐篇討論並至少 ingest 五篇來源、執行 Query 與 Lint 的操作提示及驗收清單。
+- 更新 README.md 與 outputs/DELIVERY_STATUS.md，清楚區分已發布交付物與仍需在使用者 Codex 環境完成的工作。
+- 本次新增文件與操作手冊已發布；不代表 Codex ingest 已經執行。
