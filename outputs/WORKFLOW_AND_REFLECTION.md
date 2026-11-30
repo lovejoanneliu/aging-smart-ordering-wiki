@@ -49,7 +49,7 @@ flowchart TD
 
 ## 四、目前已完成的專案檢查
 
-截至 2026-11-30，已直接檢查 GitHub main 分支的已發布內容：
+截至 2026-11-30，已直接檢查並更新 GitHub main 分支的已發布內容：
 
 | 檢查項目 | 結果 |
 |---|---|
@@ -89,11 +89,11 @@ flowchart TD
 
 **調整：** 將 Lint 分為自動結構檢查與人工證據審查兩層；不以「程式沒有報錯」宣稱知識內容完全正確。
 
-### 5. Codex 執行紀錄仍需在課堂指定環境完成
+### 5. 無法使用 Codex 時的工作流程調整
 
-目前已發布 Wiki、來源頁與 HTML 簡報，也已完成 GitHub 檔案結構檢查；但尚未取得使用者 Codex 工作階段的實際執行證據，因此不虛構 Codex ingest、對話或 lint 結果。
+使用者無法使用 Codex，因此本次改由 ChatGPT 直接讀取 GitHub Wiki、核對可公開取得的來源頁，完成 S01–S06 的人工／LLM 輔助審閱、跨頁整合、Query 示範及結構／證據界線檢查。詳細內容見 `outputs/INGEST_AND_QUERY_REPORT.md` 與 `outputs/LINT_REPORT.md`。
 
-**調整：** 使用 `outputs/CODEX_INGEST_RUNBOOK.md` 在 Codex 依序完成至少五篇來源的討論與 ingest，並把真實輸出追加至 logs/log.md。完成後再更新本文件的執行狀態。
+**調整：** 以實際完成的人工／LLM 維護取代無法執行的 Codex 操作；明確保留「非 Codex 執行」的界線，不虛構 Codex 對話、Codex lint 或真人測試結果。原 Codex 操作手冊保留作為未來可選工具說明。
 
 ## 六、設計反思與下一步
 
