@@ -1,0 +1,42 @@
+{
+  "project": "aging-smart-ordering-wiki",
+  "created": "2026-11-30",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "2024 台灣網路報告",
+      "url": "https://report.twnic.tw/2024/",
+      "type": "national survey report"
+    },
+    {
+      "id": "S02",
+      "title": "WHO Age-Friendly World: Communication and Information",
+      "url": "https://extranet.who.int/agefriendlyworld/age-friendly-practices/communication-and-information/",
+      "type": "international guidance"
+    },
+    {
+      "id": "S03",
+      "title": "UX Design for Seniors (Ages 65 and older)",
+      "url": "https://www.nngroup.com/reports/senior-citizens-on-the-web/",
+      "type": "UX research report"
+    },
+    {
+      "id": "S04",
+      "title": "The Principles of Universal Design",
+      "url": "https://design.ncsu.edu/wp-content/uploads/2022/11/principles-of-universal-design.pdf",
+      "type": "design principles"
+    },
+    {
+      "id": "S05",
+      "title": "Designing self-ordering kiosk for older adults",
+      "url": "https://doi.org/10.1016/j.chb.2024.108236",
+      "type": "peer-reviewed journal article"
+    },
+    {
+      "id": "S06",
+      "title": "Factors influencing older adults’ acceptance of voice assistants",
+      "url": "https://doi.org/10.3389/fpsyg.2024.1376207",
+      "type": "peer-reviewed journal article"
+    }
+  ]
+}
