@@ -22,3 +22,19 @@
 - 新增 outputs/CODEX_INGEST_RUNBOOK.md：提供在 OpenAI Codex 逐篇討論並至少 ingest 五篇來源、執行 Query 與 Lint 的操作提示及驗收清單。
 - 更新 README.md 與 outputs/DELIVERY_STATUS.md，清楚區分已發布交付物與仍需在使用者 Codex 環境完成的工作。
 - 本次新增文件與操作手冊已發布；不代表 Codex ingest 已經執行。
+
+
+## [2026-11-30] manual-ingest | S01–S06 source review and Wiki integration
+- 依使用者明確要求不使用 Codex、由 ChatGPT 直接完成，逐篇檢視 S01–S06 來源頁與可公開取得的官方／出版者來源。
+- 核對 S01 TWNIC 年齡分組上網率與調查期間／樣本；S02 WHO 高齡友善資訊通路；S03 NN/g 公開摘要；S04 通用設計七原則；S05 Lee et al. (2024) 自助點餐機 2×2 實驗；S06 Cao et al. (2024) 語音助理接受度研究。
+- 新增 outputs/INGEST_AND_QUERY_REPORT.md，記錄各來源的取得狀態、可支持主張、整合方向、限制、跨來源設計結論及一項 Query 測試。
+- 更新 wiki/synthesis/initial-synthesis.md，將來源直接證據、跨來源綜合、設計推論及研究缺口分層整理。
+- 更新 wiki/index.md、README.md 與 outputs/DELIVERY_STATUS.md，加入本次交付導覽。
+- raw/ 未修改。
+- 執行界線：這是 ChatGPT 協助的人工／LLM Wiki 維護，不是 Codex 實際執行紀錄；未進行真人使用者測試。
+
+## [2026-11-30] lint | Static structure and evidence-boundary review
+- 新增 outputs/LINT_REPORT.md，區分結構檢查與人工證據審查。
+- 結構檢查基礎：先前已讀取 16 份 Markdown、檢查 25 個相對連結；本次新增 Ingest／Query 報告、Lint 報告並更新索引與交付文件，後續連結檢查以最新檔案為準。
+- 人工審查確認：S01 上網率未被當成點餐能力；S05 與 S06 的研究情境未被過度外推；排隊焦慮等尚缺直接證據的內容仍標示為待驗證；設計推論與來源事實分開。
+- 未執行 Codex lint、瀏覽器自動化互動測試或高齡者真人測試；不得宣稱已完成。
