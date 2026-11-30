@@ -8,3 +8,11 @@
 - 建立概念頁、主題頁及初步跨來源綜合。
 - 注意：這是初始化建置紀錄，不代表已在使用者的 Codex 環境實際執行過 Codex ingest。
 - 待辦：使用 Codex 逐篇討論與 ingest；下載並保存可合法取得的原文；執行首次 lint。
+
+## [2026-11-30] repository-review | GitHub read-only structural validation
+- 已確認 GitHub Repository 可讀寫，預設分支為 main，專案檔案可正常讀取。
+- 逐一讀取 16 份 Markdown 文件（含索引、概念、主題、6 份來源頁與綜合頁）。
+- 自動檢查上述文件中的 25 個相對 Markdown 連結，全部可對應至已發布檔案。
+- 確認來源標記涵蓋 [S01]–[S06]，並存在 6 份對應來源頁。
+- 檢查 outputs/teaching-slides.html：含 8 張投影片、鍵盤導覽、觸控事件、列印樣式與完整 HTML 結尾。
+- 限制：此為透過 GitHub 已發布檔案進行的結構檢查，不等同在 Codex 執行 LLM Wiki ingest，也不等同瀏覽器實際互動測試或課堂使用者測試；尚未執行 Codex 專屬語意 lint。
