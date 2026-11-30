@@ -38,3 +38,9 @@
 - 結構檢查基礎：先前已讀取 16 份 Markdown、檢查 25 個相對連結；本次新增 Ingest／Query 報告、Lint 報告並更新索引與交付文件，後續連結檢查以最新檔案為準。
 - 人工審查確認：S01 上網率未被當成點餐能力；S05 與 S06 的研究情境未被過度外推；排隊焦慮等尚缺直接證據的內容仍標示為待驗證；設計推論與來源事實分開。
 - 未執行 Codex lint、瀏覽器自動化互動測試或高齡者真人測試；不得宣稱已完成。
+
+
+## [2026-11-30] final-review | Delivery link scope clarification
+- 更新 outputs/LINT_REPORT.md，清楚區分先前 25 個相對連結檢查與本次新增交付文件連結的逐項核對範圍。
+- 確認新增的 INGEST_AND_QUERY_REPORT.md、LINT_REPORT.md 已發布，索引與 README 已加入導覽。
+- 本次操作未修改 raw/。
